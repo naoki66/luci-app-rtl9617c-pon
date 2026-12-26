@@ -1367,3 +1367,687 @@ msgid "Authentication Failed: %s"
 msgstr "认证未通过：%s"
 msgid "Last Auth Failed: %s"
 msgstr "上次认证未通过：%s"
+
+msgid "PON mode change pending"
+msgstr "PON 模式变更待生效"
+
+msgid "The configured PON mode differs from the active mode. A system reboot is required to activate it."
+msgstr "配置的 PON 模式与当前运行模式不一致，需要重启系统后才能生效。"
+
+msgid "GPON 2.5G/1.25G"
+msgstr "GPON 2.5G/1.25G"
+
+msgid "XG-PON 10G/2.5G"
+msgstr "XG-PON 10G/2.5G"
+
+msgid "XGS-PON 10G/10G"
+msgstr "XGS-PON 10G/10G"
+
+msgid "EPON 1G/1G"
+msgstr "EPON 1G/1G"
+
+msgid "10G-EPON 10G/1G"
+msgstr "10G-EPON 10G/1G"
+
+msgid "10G-EPON 10G/10G"
+msgstr "10G-EPON 10G/10G"
+
+msgid "Not active"
+msgstr "未运行"
+
+msgid "Yes"
+msgstr "是"
+
+msgid "No"
+msgstr "否"
+
+msgid "Not supported"
+msgstr "设备未提供"
+
+msgid "Waiting for optical signal"
+msgstr "等待光信号"
+
+msgid "PMA configured"
+msgstr "PMA 已配置"
+
+msgid "Waiting for line synchronization"
+msgstr "等待线路同步"
+
+msgid "Protocol activation in progress"
+msgstr "正在激活线路协议"
+
+msgid "Operational"
+msgstr "运行中"
+
+msgid "Waiting for discovery"
+msgstr "等待发现"
+
+msgid "Waiting for Discovery Gate"
+msgstr "等待 Discovery Gate"
+
+msgid "Register Request sent"
+msgstr "已发送 Register Request"
+
+msgid "Register received; ACK pending"
+msgstr "已收到 Register，等待发送 ACK"
+
+msgid "Registration denied"
+msgstr "注册被拒绝"
+
+msgid "Not applicable"
+msgstr "不适用"
+
+msgid "Hunt"
+msgstr "正在搜索同步"
+
+msgid "Pre-sync"
+msgstr "预同步"
+
+msgid "Synchronized"
+msgstr "已同步"
+
+msgid "Re-synchronizing"
+msgstr "正在重新同步"
+
+msgid "OLT did not request authentication"
+msgstr "OLT 未请求认证"
+
+msgid "Pending"
+msgstr "等待结果"
+
+msgid "Not authenticated"
+msgstr "尚未认证"
+
+msgid "Accepted"
+msgstr "认证通过"
+
+msgid "Rejected"
+msgstr "认证失败"
+
+msgid "LOID exists, but the password is incorrect"
+msgstr "LOID 存在，但密码错误"
+
+msgid "LOID is already authenticated by another ONU"
+msgstr "该 LOID 已被其他 ONU 认证"
+
+msgid "Reserved authentication status"
+msgstr "保留的认证状态"
+
+msgid "PON line stopped"
+msgstr "PON 线路已停止"
+
+msgid "Waiting for GEM configuration"
+msgstr "等待 GEM 配置"
+
+msgid "Waiting for PLOAM Alloc-ID assignment"
+msgstr "等待 PLOAM 分配 Alloc-ID"
+
+msgid "PLOAM did not assign the Alloc-IDs in time"
+msgstr "PLOAM 超时未分配 Alloc-ID"
+
+msgid "Existing kernel mapping"
+msgstr "内核已有映射"
+
+msgid "Multiple data paths require packet classification"
+msgstr "多条数据通路需要报文分类支持"
+
+msgid "Failed to apply mapping"
+msgstr "应用映射失败"
+
+msgid "Failed to clear mapping"
+msgstr "清除映射失败"
+
+msgid "Waiting for CTC discovery"
+msgstr "等待 CTC 发现"
+
+msgid "CTC version offered"
+msgstr "已上报 CTC 版本"
+
+msgid "Transparent"
+msgstr "透明"
+
+msgid "Tag"
+msgstr "标记"
+
+msgid "Translation"
+msgstr "转换"
+
+msgid "N:1 aggregation"
+msgstr "N:1 聚合"
+
+msgid "Trunk"
+msgstr "Trunk"
+
+msgid "Not provisioned"
+msgstr "尚未下发"
+
+msgid "Any VLAN (transparent)"
+msgstr "任意 VLAN（透明传输）"
+
+msgid "Strip outer VLAN tag"
+msgstr "剥除外层 VLAN 标签"
+
+msgid "Add tag"
+msgstr "添加标签"
+
+msgid "Replace TCI"
+msgstr "替换 TCI"
+
+msgid "Replace VID"
+msgstr "替换 VID"
+
+msgid "Add tag from service package"
+msgstr "按组播业务包表添加标签"
+
+msgid "Replace TCI from service package"
+msgstr "按组播业务包表替换 TCI"
+
+msgid "Replace VID from service package"
+msgstr "按组播业务包表替换 VID"
+
+msgid "Unchanged"
+msgstr "保持原样"
+
+msgid "Enhanced security disabled"
+msgstr "增强安全已禁用"
+
+msgid "Key index %s"
+msgstr "密钥索引 %s"
+
+msgid "Any tagged VLAN"
+msgstr "任意带标签 VLAN"
+
+msgid "Not specified"
+msgstr "未指定"
+
+msgid "Any"
+msgstr "任意"
+
+msgid "AES N/A"
+msgstr "AES 不适用"
+
+msgid "AES on"
+msgstr "AES 开启"
+
+msgid "AES off"
+msgstr "AES 关闭"
+
+msgid "Slightly high"
+msgstr "略高"
+
+msgid "Overload"
+msgstr "过强"
+
+msgid "Within the normal range"
+msgstr "在正常范围内"
+
+msgid "Close to the alarm threshold"
+msgstr "接近告警门限"
+
+msgid "Outside the normal range"
+msgstr "超出正常范围"
+
+msgid "LOID authentication"
+msgstr "LOID 认证结果"
+
+msgid "Password authentication"
+msgstr "密码认证"
+
+msgid "Registration-ID configured locally"
+msgstr "本机已配置 Registration-ID"
+
+msgid "Not configured"
+msgstr "未配置"
+
+msgid "LOID configured locally"
+msgstr "本机已配置 LOID"
+
+msgid "PLOAM registration"
+msgstr "PLOAM 注册"
+
+msgid "None recorded"
+msgstr "无记录"
+
+msgid "%d d"
+msgstr "%d 天"
+
+msgid "%d h"
+msgstr "%d 小时"
+
+msgid "%d min"
+msgstr "%d 分钟"
+
+msgid "%d s"
+msgstr "%d 秒"
+
+msgid "MAC authentication"
+msgstr "MAC 认证"
+
+msgid "None"
+msgstr "无"
+
+msgid "CTC authentication result"
+msgstr "CTC 认证结果"
+
+msgid "CTC service provisioning"
+msgstr "CTC 业务下发"
+
+msgid "MAC discovery"
+msgstr "MAC 发现"
+
+msgid "Stable"
+msgstr "稳定"
+
+msgid "%s / %s"
+msgstr "%s / %s"
+
+msgid "Registration state"
+msgstr "注册状态"
+
+msgid "Not registered"
+msgstr "未注册"
+
+msgid "OAM discovery"
+msgstr "OAM 发现"
+
+msgid "Authentication mode"
+msgstr "认证方式"
+
+msgid "Authentication source"
+msgstr "认证来源"
+
+msgid "Authentication state"
+msgstr "认证状态"
+
+msgid "Authentication duration"
+msgstr "认证持续时长"
+
+msgid "Frames RX / TX"
+msgstr "收发包数 RX / TX"
+
+msgid "Rejection reason"
+msgstr "拒绝原因"
+
+msgid "Configured PON SN"
+msgstr "配置的 PON SN"
+
+msgid "factory identity"
+msgstr "出厂标识"
+
+msgid "Active PON SN (hex)"
+msgstr "当前生效的 PON SN（十六进制）"
+
+msgid "Unable to read PON status"
+msgstr "无法读取 PON 状态"
+
+msgid "Current line mode"
+msgstr "当前线路模式"
+
+msgid "Configured line mode"
+msgstr "配置线路模式"
+
+msgid "Configuration state"
+msgstr "配置状态"
+
+msgid "System reboot required"
+msgstr "需要重启系统"
+
+msgid "Line stopped"
+msgstr "线路已停止"
+
+msgid "Module supply voltage / bias current"
+msgstr "模块电压/电流"
+
+msgid "Optical frontend temperature"
+msgstr "光前端温度"
+
+msgid "Calibration state"
+msgstr "校准状态"
+
+msgid "Loaded"
+msgstr "已加载"
+
+msgid "Missing"
+msgstr "缺失"
+
+msgid "Invalid format"
+msgstr "格式错误"
+
+msgid "Not required"
+msgstr "无需校准"
+
+msgid "Frontend TX gate enabled"
+msgstr "光前端发射门已启用"
+
+msgid "Optical module read error"
+msgstr "光模块读取错误码"
+
+msgid "Ready"
+msgstr "已就绪"
+
+msgid "Waiting for service configuration"
+msgstr "等待业务配置"
+
+msgid "Waiting for registration"
+msgstr "等待注册"
+
+msgid "Not assigned"
+msgstr "未分配"
+
+msgid "PON"
+msgstr "PON"
+
+msgid "Optical signal detected"
+msgstr "已检测到光信号"
+
+msgid "MPCP state"
+msgstr "MPCP 状态"
+
+msgid "ONU state"
+msgstr "ONU 状态"
+
+msgid "Service state"
+msgstr "业务状态"
+
+msgid "Receive optical power"
+msgstr "接收光功率"
+
+msgid "Transmit optical power"
+msgstr "发射光功率"
+
+msgid "Upstream transmitter"
+msgstr "上行发送"
+
+msgid "Line state"
+msgstr "线路状态"
+
+msgid "PCS profile"
+msgstr "PCS 配置档"
+
+msgid "Line configuration"
+msgstr "线路配置"
+
+msgid "Receiver active"
+msgstr "接收器已启动"
+
+msgid "PCS synchronized"
+msgstr "PCS 已同步"
+
+msgid "PHY ready"
+msgstr "PHY 就绪"
+
+msgid "GTC state"
+msgstr "GTC 状态"
+
+msgid "XGTC state"
+msgstr "XGTC 状态"
+
+msgid "LLID0 data path configured"
+msgstr "LLID0 数据通路已配置"
+
+msgid "Kernel data path configured"
+msgstr "内核数据通路已配置"
+
+msgid "Link readiness"
+msgstr "链路就绪状态"
+
+msgid "LLID0"
+msgstr "LLID0"
+
+msgid "ONU-ID"
+msgstr "ONU-ID"
+
+msgid "SN armed"
+msgstr "SN 已锁存"
+
+msgid "Registration identity"
+msgstr "注册与身份"
+
+msgid "Link events"
+msgstr "链路事件"
+
+msgid "Last start error"
+msgstr "最近启动错误"
+
+msgid "Activation IRQ count"
+msgstr "激活中断次数"
+
+msgid "Deactivations"
+msgstr "去激活次数"
+
+msgid "MAC resets"
+msgstr "MAC 复位次数"
+
+msgid "Reset reason"
+msgstr "复位原因"
+
+msgid "Registration handshake"
+msgstr "注册过程"
+
+msgid "Registration attempts"
+msgstr "注册尝试次数"
+
+msgid "Registration events"
+msgstr "注册事件数"
+
+msgid "Register frames"
+msgstr "注册帧数"
+
+msgid "Register NACKs"
+msgstr "Register NACK"
+
+msgid "MPCP IRQ count"
+msgstr "MPCP 中断次数"
+
+msgid "Registered LLID mask"
+msgstr "已注册 LLID 掩码"
+
+msgid "Waiting LLID mask"
+msgstr "等待注册 LLID 掩码"
+
+msgid "Frame counters"
+msgstr "帧计数"
+
+msgid "Downstream OMCI messages"
+msgstr "下行 OMCI 消息数"
+
+msgid "Upstream OMCI messages"
+msgstr "上行 OMCI 消息数"
+
+msgid "MAC RX frames"
+msgstr "MAC 接收帧数"
+
+msgid "MAC TX frames"
+msgstr "MAC 发送帧数"
+
+msgid "FE active flows"
+msgstr "FE 活跃流数"
+
+msgid "FE installs"
+msgstr "FE 表项安装数"
+
+msgid "FE deletes"
+msgstr "FE 表项删除数"
+
+msgid "PON RX bytes"
+msgstr "PON 接收字节数"
+
+msgid "PON TX bytes"
+msgstr "PON 发送字节数"
+
+msgid "Optical frontend"
+msgstr "光模块"
+
+msgid "The optical module did not answer. Power and temperature readings are unavailable."
+msgstr "光模块未响应，光功率与温度读数暂不可用。"
+
+msgid "Line details"
+msgstr "线路详情"
+
+msgid "OMCI"
+msgstr "OMCI"
+
+msgid "OMCI channel online"
+msgstr "OMCI 通道在线"
+
+msgid "Data path state"
+msgstr "数据通路状态"
+
+msgid "OLT vendor ID"
+msgstr "OLT 厂商 ID"
+
+msgid "OLT version"
+msgstr "OLT 版本"
+
+msgid "Protocol details"
+msgstr "协议详情"
+
+msgid "Active Alloc-ID"
+msgstr "当前 Alloc-ID"
+
+msgid "Active GEM-ID"
+msgstr "当前 GEM-ID"
+
+msgid "Last authentication failure"
+msgstr "最近一次认证失败"
+
+msgid "OLT equipment ID"
+msgstr "OLT 设备 ID"
+
+msgid "OMCI VLAN IDs"
+msgstr "OMCI VLAN ID"
+
+msgid "Multicast downstream VLAN IDs"
+msgstr "组播下行 VLAN ID"
+
+msgid "Multicast downstream tag action"
+msgstr "组播下行标签动作"
+
+msgid "IGMP upstream tag action"
+msgstr "IGMP 上行标签动作"
+
+msgid "IGMP upstream VLAN IDs"
+msgstr "IGMP 上行 VLAN ID"
+
+msgid "OLT broadcast keys"
+msgstr "OLT 广播密钥"
+
+msgid "Received OMCI messages"
+msgstr "OMCI 接收报文"
+
+msgid "OMCI parse errors"
+msgstr "OMCI 解析错误"
+
+msgid "Waiting for line readiness"
+msgstr "等待线路就绪"
+
+msgid "Waiting for IEEE OAM discovery"
+msgstr "等待 IEEE OAM 发现"
+
+msgid "No explicit VLAN IDs"
+msgstr "未指定 VLAN ID"
+
+msgid "EPON OAM"
+msgstr "EPON OAM"
+
+msgid "CTC (China Telecom)"
+msgstr "CTC（中国电信）"
+
+msgid "IEEE 802.3ah"
+msgstr "IEEE 802.3ah"
+
+msgid "OAM carrier state"
+msgstr "OAM 承载状态"
+
+msgid "IEEE OAM discovery"
+msgstr "IEEE OAM 发现"
+
+msgid "CTC discovery"
+msgstr "CTC 发现"
+
+msgid "Negotiated CTC version"
+msgstr "CTC 协商版本"
+
+msgid "Not negotiated"
+msgstr "尚未协商"
+
+msgid "OAM messages RX / TX"
+msgstr "OAM 报文收 / 发"
+
+msgid "Configured OAM profile"
+msgstr "配置的 OAM 协议"
+
+msgid "Last CTC VLAN object"
+msgstr "最近下发的 CTC VLAN 对象"
+
+msgid "Last CTC VLAN mode"
+msgstr "最近下发的 CTC VLAN 模式"
+
+msgid "CTC VLAN IDs"
+msgstr "CTC VLAN ID"
+
+msgid "OAM parse errors"
+msgstr "OAM 解析错误"
+
+msgid "Alloc %s"
+msgstr "Alloc %s"
+
+msgid "T-CONT %s"
+msgstr "T-CONT %s"
+
+msgid "P-bit %s"
+msgstr "P-bit %s"
+
+msgid "Alloc-ID / T-CONT"
+msgstr "Alloc-ID / T-CONT"
+
+msgid "T-CONT"
+msgstr "T-CONT"
+
+msgid "P-bit mask"
+msgstr "P-bit 掩码"
+
+msgid "Priority"
+msgstr "优先级"
+
+msgid "Queue %s"
+msgstr "队列 %s"
+
+msgid "IGMP upstream VLAN"
+msgstr "IGMP 上行 VLAN"
+
+msgid "EPON uses LLIDs instead of GEM."
+msgstr "EPON 使用 LLID，不使用 GEM。"
+
+msgid "No OLT-provisioned GEM service channels to display yet."
+msgstr "尚未获取到 OLT 下发的 GEM 业务通道。"
+
+msgid "Drop %s"
+msgstr "丢包 %s"
+
+msgid "%d ports"
+msgstr "%d 个端口"
+
+msgid "Unable to read physical port status."
+msgstr "无法读取物理端口状态。"
+
+msgid "No physical ports are available."
+msgstr "没有可用的物理端口。"
+
+msgid "Physical ports & cumulative traffic"
+msgstr "物理端口与累计流量"
+
+msgid "%d channels"
+msgstr "%d 条通道"
+
+msgid "OLT-provisioned GEM service channels"
+msgstr "OLT 下发的 GEM 业务通道"
+
+msgid "No PON instances are configured."
+msgstr "没有配置 PON 实例。"
+
+msgid "Status overview"
+msgstr "状态概览"
+
+msgid "Live PON line status, optical readings and registration details reported by the ONU."
+msgstr "实时显示 ONU 上报的 PON 线路状态、光学读数和注册详情。"
